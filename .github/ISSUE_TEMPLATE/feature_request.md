@@ -1,6 +1,6 @@
 ---
 name: Feature request
-about: Suggest an idea for this project
+about: Suggest a new feature for the NetworkAnalyzer
 title: ''
 labels: feature request
 assignees: Dragennd
