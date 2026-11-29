@@ -6,8 +6,10 @@
 The Network Analyzer is a network monitoring and troubleshooting tool built in C# with cross-platform support currently for Windows and Linux.
 
 > [!NOTE]
-> This application is designed to be portable and does not install anywhere or create registry keys.
-> All data gets stored local on the computer its ran on, using a folder created under `%USERPROFILE%\Documents\` labeled `Network Analyzer`.
+> This application is designed to be portable and does not install anywhere or create registry keys. All data gets stored local on the computer its ran on, using a folder created under `%USERPROFILE%\Documents\` labeled `Network Analyzer`.
+
+> [!IMPORTANT]
+> The Network Analyzer directory used to be located in `C:\Network Analyzer\`. With the implementation of cross-platform support, this directory will no longer be used and any databases stored there will not be supported.
 
 ## Disclaimer
 This application is built and tested 100% by hand, no AI was involved in its creation to the extent of commits or actual coding work. The only AI usage involved is related to supplemental learning of the C# language and getting coding examples, similar to StackOverflow.
