@@ -1,10 +1,9 @@
 # Network Analyzer
 [![Download latest Windows release](https://github.com/user-attachments/assets/d8b2fb64-8690-4b23-822c-b38cbdef3337)]()
 [![Download latest Linux release](https://github.com/user-attachments/assets/89e58fec-3666-43b3-9a85-f981447a2443)]()
-[![Launch the Network Analyzer Wiki](https://github.com/user-attachments/assets/531249e2-13ff-49b5-89a1-7324d6297de7)](https://github.com/Dragennd/NetworkAnalyzer/wiki)
+[![Launch the Network Analyzer Wiki](https://github.com/user-attachments/assets/31e0eef1-c36c-40ee-849a-ccf63e2db06b)](https://github.com/Dragennd/NetworkAnalyzer/wiki)
 
 The Network Analyzer is a network monitoring and troubleshooting tool built in C# with cross-platform support currently for Windows and Linux.
-
 
 > [!NOTE]
 > This application is designed to be portable and does not install anywhere or create registry keys.
