@@ -1,10 +1,10 @@
 ---
-name: Bug report
-about: Define a problem with the Network Analyzer
+name: Feature request
+about: Suggest an idea for the Network Analyzer
 title: ''
-labels: bug
+labels: feature request
 assignees: Dragennd
-type: Bug
+type: Feature
 
 ---
 
