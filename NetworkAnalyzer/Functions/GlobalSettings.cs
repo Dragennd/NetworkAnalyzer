@@ -21,7 +21,7 @@ internal class GlobalSettings
     public static string LocalDatabasePath { get; } = "NetworkAnalyzer.Data.NetworkAnalyzerDB.db";
     public static string LocalConfigPath { get; } = "NetworkAnalyzer.Data.config.json";
     public static string BuildVersion { get; } = "3.0.0"; // This is used for both the app version and the db version
-    public static string BuildDate { get; } = "10/1/2026";
+    public static string BuildDate { get; } = "11/29/2026";
     public static string LastCheckedForUpdates { get; set; } = "Never";
     public static string DatabaseSize { get; set; } = string.Empty;
     #endregion System Defaults
