@@ -1,3 +1,13 @@
+---
+name: Bug report
+about: Define a problem with the Network Analyzer
+title: ''
+labels: bug
+assignees: Dragennd
+type: Bug
+
+---
+
 ## Describe the bug
 A clear and concise description of what the bug is.
 
