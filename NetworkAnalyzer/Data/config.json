@@ -1,0 +1,9 @@
+{
+    "DefaultTheme": "Dark",
+    "DefaultPortScanMode": "Common",
+    "MaxHops": 30,
+    "DefaultScanMode": "Auto",
+    "LastCheckedForUpdates": "Never",
+    "DefaultMaxAllowableJitter": 100,
+    "DefaultReportGenerationMode": "CSV"
+}

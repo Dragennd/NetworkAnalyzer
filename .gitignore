@@ -1,11 +1,6 @@
-# Ignore the bin directory
 bin/
-
-# Ignore the debug directory
 obj/
-
-# Ignore the .user files
-*.user
-
-# Ignore the .vs directory
-/.vs/
+publish/
+/packages/
+riderModule.iml
+/_ReSharper.Caches/
